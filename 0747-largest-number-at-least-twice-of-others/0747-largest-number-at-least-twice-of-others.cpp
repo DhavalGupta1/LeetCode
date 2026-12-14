@@ -13,7 +13,7 @@ public:
                 max2=nums[i];
             }
         }
-        cout<<max1<<" "<<max2<<endl;
+        // cout<<max1<<" "<<max2<<endl;
         if(max2*2<=max1) return in;
         return -1;
     }
